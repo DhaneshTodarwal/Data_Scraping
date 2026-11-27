@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-26",
+  "collection_time": "20:31:24",
+  "nifty": {
+    "ltp": 25884.5,
+    "atm": 25900,
+    "strikes_collected": 61,
+    "candles": 0
+  },
+  "banknifty": {
+    "ltp": 63535.3,
+    "atm": 63500,
+    "strikes_collected": 64,
+    "candles": 0
+  },
+  "top_stocks_collected": 47,
+  "total_files": 255,
+  "errors": 0,
+  "status": "success"
+}

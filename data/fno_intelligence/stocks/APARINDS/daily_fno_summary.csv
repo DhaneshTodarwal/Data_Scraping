@@ -1,0 +1,2 @@
+Date,Spot_Price,Fut_Close,Fut_OI,Fut_OI_Chg,Fut_Volume,Near_Expiry,Max_Call_OI_Strike,Max_Call_OI,Max_Put_OI_Strike,Max_Put_OI,PCR_OI,ATM_IV
+2026-11-26,14200.24,14219.0,13650,9150,484,2026-12-29,15000.0,8550,14000.0,1450,0.185,0.5612

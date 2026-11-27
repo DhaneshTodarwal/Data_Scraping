@@ -1,0 +1,13 @@
+{
+    "date": "2026-11-16",
+    "DII": {
+        "buy_value_crores": 11752.03,
+        "sell_value_crores": 15271.08,
+        "net_value_crores": -3519.05
+    },
+    "FII": {
+        "buy_value_crores": 15636.88,
+        "sell_value_crores": 10772.2,
+        "net_value_crores": 4864.68
+    }
+}

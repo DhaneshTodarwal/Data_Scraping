@@ -1,0 +1,93 @@
+[2026-11-27 15:35:01] ==============================================
+[2026-11-27 15:35:01] 🚀 STOCK INTELLIGENCE COLLECTOR
+[2026-11-27 15:35:01] ==============================================
+2026-11-27 15:35:01,862 - INFO - ============================================================
+2026-11-27 15:35:01,862 - INFO - 🚀 STOCK INTELLIGENCE COLLECTOR
+2026-11-27 15:35:01,862 - INFO - 📅 Date: 2026-11-27
+2026-11-27 15:35:01,862 - INFO - ============================================================
+2026-11-27 15:35:01,862 - INFO - ============================================================
+2026-11-27 15:35:01,862 - INFO - STEP 1: Collecting Option Chains
+2026-11-27 15:35:01,862 - INFO - ============================================================
+2026-11-27 15:35:01,862 - INFO - [1/10] Fetching RELIANCE...
+2026-11-27 15:35:01,863 - INFO - Initializing NSE session...
+2026-11-27 15:35:01,866 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b715160>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:01,867 - WARNING -   ❌ RELIANCE: Failed
+2026-11-27 15:35:03,867 - INFO - [2/10] Fetching HDFCBANK...
+2026-11-27 15:35:03,867 - INFO - Initializing NSE session...
+2026-11-27 15:35:03,870 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71cf50>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:03,870 - WARNING -   ❌ HDFCBANK: Failed
+2026-11-27 15:35:05,871 - INFO - [3/10] Fetching ICICIBANK...
+2026-11-27 15:35:05,871 - INFO - Initializing NSE session...
+2026-11-27 15:35:05,874 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71d590>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:05,874 - WARNING -   ❌ ICICIBANK: Failed
+2026-11-27 15:35:07,874 - INFO - [4/10] Fetching INFY...
+2026-11-27 15:35:07,874 - INFO - Initializing NSE session...
+2026-11-27 15:35:07,877 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71d810>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:07,877 - WARNING -   ❌ INFY: Failed
+2026-11-27 15:35:09,878 - INFO - [5/10] Fetching TCS...
+2026-11-27 15:35:09,878 - INFO - Initializing NSE session...
+2026-11-27 15:35:09,881 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71dd10>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:09,882 - WARNING -   ❌ TCS: Failed
+2026-11-27 15:35:11,882 - INFO - [6/10] Fetching SBIN...
+2026-11-27 15:35:11,882 - INFO - Initializing NSE session...
+2026-11-27 15:35:11,884 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71da90>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:11,884 - WARNING -   ❌ SBIN: Failed
+2026-11-27 15:35:13,884 - INFO - [7/10] Fetching AXISBANK...
+2026-11-27 15:35:13,884 - INFO - Initializing NSE session...
+2026-11-27 15:35:13,887 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71d1d0>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:13,887 - WARNING -   ❌ AXISBANK: Failed
+2026-11-27 15:35:15,887 - INFO - [8/10] Fetching KOTAKBANK...
+2026-11-27 15:35:15,888 - INFO - Initializing NSE session...
+2026-11-27 15:35:15,890 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71d310>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:15,890 - WARNING -   ❌ KOTAKBANK: Failed
+2026-11-27 15:35:17,891 - INFO - [9/10] Fetching BAJFINANCE...
+2026-11-27 15:35:17,891 - INFO - Initializing NSE session...
+2026-11-27 15:35:17,893 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71cf50>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:17,894 - WARNING -   ❌ BAJFINANCE: Failed
+2026-11-27 15:35:19,894 - INFO - [10/10] Fetching TATAMOTORS...
+2026-11-27 15:35:19,894 - INFO - Initializing NSE session...
+2026-11-27 15:35:19,897 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71c550>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:19,897 - WARNING -   ❌ TATAMOTORS: Failed
+2026-11-27 15:35:21,897 - INFO - Collected: 0, Failed: 10
+2026-11-27 15:35:21,898 - INFO - ============================================================
+2026-11-27 15:35:21,898 - INFO - STEP 2: Collecting Gainers/Losers
+2026-11-27 15:35:21,898 - INFO - ============================================================
+2026-11-27 15:35:21,898 - INFO - Initializing NSE session...
+2026-11-27 15:35:21,901 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71c190>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:22,902 - INFO - Initializing NSE session...
+2026-11-27 15:35:22,905 - ERROR - Session init error: HTTPSConnectionPool(host='www.nseindia.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7e507b71de50>: Failed to resolve 'www.nseindia.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-11-27 15:35:22,905 - INFO -   Gainers: 0
+2026-11-27 15:35:22,905 - INFO -   Losers: 0
+2026-11-27 15:35:22,905 - INFO - ============================================================
+2026-11-27 15:35:22,905 - INFO - STEP 3: Detecting OI Spurts
+2026-11-27 15:35:22,906 - INFO - ============================================================
+2026-11-27 15:35:22,911 - INFO -   Total Spurts: 0
+2026-11-27 15:35:22,911 - INFO -   Long Buildups: 0
+2026-11-27 15:35:22,911 - INFO -   Short Buildups: 0
+2026-11-27 15:35:22,911 - INFO -   Market Sentiment: NEUTRAL
+2026-11-27 15:35:22,911 - INFO - ============================================================
+2026-11-27 15:35:22,911 - INFO - STEP 4: Generating Predictions
+2026-11-27 15:35:22,911 - INFO - ============================================================
+2026-11-27 15:35:22,913 - INFO -   Total Predictions: 0
+2026-11-27 15:35:22,913 - INFO -   Top Bullish: []
+2026-11-27 15:35:22,913 - INFO -   Top Bearish: []
+2026-11-27 15:35:22,913 - INFO - ============================================================
+2026-11-27 15:35:22,913 - INFO - STEP 5: Generating Daily Report
+2026-11-27 15:35:22,913 - INFO - ============================================================
+2026-11-27 15:35:22,914 - INFO -   Report generated successfully
+2026-11-27 15:35:22,914 - INFO - ============================================================
+2026-11-27 15:35:22,914 - INFO - ✅ ALL STEPS COMPLETED SUCCESSFULLY
+2026-11-27 15:35:22,914 - INFO - 📁 Data saved to: stock_intelligence/2026-11-27/
+2026-11-27 15:35:22,914 - INFO - ============================================================
+
+📊 Collection Summary:
+  • Option chains: 0 stocks
+  • Gainers: 0
+  • Losers: 0
+  • OI Spurts: 0
+  • Predictions: 0
+
+📁 Data saved to: stock_intelligence/2026-11-27/
+[2026-11-27 15:35:22] ==============================================
+[2026-11-27 15:35:22] ✅ COLLECTION COMPLETED
+[2026-11-27 15:35:22] ==============================================
