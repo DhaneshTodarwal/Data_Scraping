@@ -12,7 +12,18 @@
   "delivery_pct": 41.32,
   "del_mult": 2.67,
   "status": "ACTIVE",
-  "daily_updates": [],
+  "daily_updates": [
+    {
+      "date": "2026-12-07",
+      "open": 1435.300048828125,
+      "high": 1438.0,
+      "low": 1407.5,
+      "close": 1416.0,
+      "pct_vs_scan": -2.68,
+      "status": "ACTIVE",
+      "delivery_pct": 43.3
+    }
+  ],
   "result": null,
   "exit_date": null,
   "exit_price": null,

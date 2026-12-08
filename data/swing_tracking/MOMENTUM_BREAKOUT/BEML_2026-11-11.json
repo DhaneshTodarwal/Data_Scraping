@@ -11,7 +11,7 @@
   "vol_mult": 9.99,
   "delivery_pct": 10.95,
   "del_mult": 4.13,
-  "status": "ACTIVE",
+  "status": "TARGET_HIT",
   "daily_updates": [
     {
       "date": "2026-11-12",
@@ -22,11 +22,21 @@
       "pct_vs_scan": 0.64,
       "status": "ACTIVE",
       "delivery_pct": 25.81
+    },
+    {
+      "date": "2026-12-07",
+      "open": 2368.0,
+      "high": 2449.89990234375,
+      "low": 2350.0,
+      "close": 2435.39990234375,
+      "pct_vs_scan": 15.31,
+      "status": "TARGET_HIT",
+      "delivery_pct": 34.98
     }
   ],
-  "result": null,
-  "exit_date": null,
-  "exit_price": null,
-  "pnl_pct": null,
-  "reason": null
+  "result": "WIN",
+  "exit_date": "2026-12-07",
+  "exit_price": 2323.2,
+  "pnl_pct": 10.0,
+  "reason": "Target \u20b92323.2 hit"
 }

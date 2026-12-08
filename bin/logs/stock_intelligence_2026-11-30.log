@@ -1,0 +1,81 @@
+[2026-11-30 15:35:02] ==============================================
+[2026-11-30 15:35:02] 🚀 STOCK INTELLIGENCE COLLECTOR
+[2026-11-30 15:35:02] ==============================================
+2026-11-30 15:35:05,728 - INFO - ============================================================
+2026-11-30 15:35:05,729 - INFO - 🚀 STOCK INTELLIGENCE COLLECTOR
+2026-11-30 15:35:05,731 - INFO - 📅 Date: 2026-11-30
+2026-11-30 15:35:05,732 - INFO - ============================================================
+2026-11-30 15:35:05,733 - INFO - ============================================================
+2026-11-30 15:35:05,733 - INFO - STEP 1: Collecting Option Chains
+2026-11-30 15:35:05,734 - INFO - ============================================================
+2026-11-30 15:35:05,734 - INFO - [1/10] Fetching RELIANCE...
+2026-11-30 15:35:05,735 - INFO - Initializing NSE session...
+2026-11-30 15:35:06,317 - WARNING -   ❌ RELIANCE: Failed
+2026-11-30 15:35:08,319 - INFO - [2/10] Fetching HDFCBANK...
+2026-11-30 15:35:08,320 - INFO - Initializing NSE session...
+2026-11-30 15:35:08,738 - WARNING -   ❌ HDFCBANK: Failed
+2026-11-30 15:35:10,740 - INFO - [3/10] Fetching ICICIBANK...
+2026-11-30 15:35:10,741 - INFO - Initializing NSE session...
+2026-11-30 15:35:11,097 - WARNING -   ❌ ICICIBANK: Failed
+2026-11-30 15:35:13,098 - INFO - [4/10] Fetching INFY...
+2026-11-30 15:35:13,120 - INFO - Initializing NSE session...
+2026-11-30 15:35:15,839 - WARNING -   ❌ INFY: Failed
+2026-11-30 15:35:17,841 - INFO - [5/10] Fetching TCS...
+2026-11-30 15:35:17,851 - INFO - Initializing NSE session...
+2026-11-30 15:35:18,407 - WARNING -   ❌ TCS: Failed
+2026-11-30 15:35:20,420 - INFO - [6/10] Fetching SBIN...
+2026-11-30 15:35:20,428 - INFO - Initializing NSE session...
+2026-11-30 15:35:20,968 - WARNING -   ❌ SBIN: Failed
+2026-11-30 15:35:22,991 - INFO - [7/10] Fetching AXISBANK...
+2026-11-30 15:35:22,992 - INFO - Initializing NSE session...
+2026-11-30 15:35:23,406 - WARNING -   ❌ AXISBANK: Failed
+2026-11-30 15:35:25,407 - INFO - [8/10] Fetching KOTAKBANK...
+2026-11-30 15:35:25,409 - INFO - Initializing NSE session...
+2026-11-30 15:35:25,875 - WARNING -   ❌ KOTAKBANK: Failed
+2026-11-30 15:35:27,877 - INFO - [9/10] Fetching BAJFINANCE...
+2026-11-30 15:35:27,878 - INFO - Initializing NSE session...
+2026-11-30 15:35:28,314 - WARNING -   ❌ BAJFINANCE: Failed
+2026-11-30 15:35:30,316 - INFO - [10/10] Fetching TATAMOTORS...
+2026-11-30 15:35:30,317 - INFO - Initializing NSE session...
+2026-11-30 15:35:30,688 - WARNING -   ❌ TATAMOTORS: Failed
+2026-11-30 15:35:32,690 - INFO - Collected: 0, Failed: 10
+2026-11-30 15:35:32,691 - INFO - ============================================================
+2026-11-30 15:35:32,691 - INFO - STEP 2: Collecting Gainers/Losers
+2026-11-30 15:35:32,691 - INFO - ============================================================
+2026-11-30 15:35:32,691 - INFO - Initializing NSE session...
+2026-11-30 15:35:34,018 - INFO - Initializing NSE session...
+2026-11-30 15:35:34,436 - INFO -   Gainers: 0
+2026-11-30 15:35:34,437 - INFO -   Losers: 0
+2026-11-30 15:35:34,438 - INFO - ============================================================
+2026-11-30 15:35:34,439 - INFO - STEP 3: Detecting OI Spurts
+2026-11-30 15:35:34,440 - INFO - ============================================================
+2026-11-30 15:35:34,445 - INFO -   Total Spurts: 0
+2026-11-30 15:35:34,446 - INFO -   Long Buildups: 0
+2026-11-30 15:35:34,447 - INFO -   Short Buildups: 0
+2026-11-30 15:35:34,448 - INFO -   Market Sentiment: NEUTRAL
+2026-11-30 15:35:34,449 - INFO - ============================================================
+2026-11-30 15:35:34,449 - INFO - STEP 4: Generating Predictions
+2026-11-30 15:35:34,450 - INFO - ============================================================
+2026-11-30 15:35:34,454 - INFO -   Total Predictions: 0
+2026-11-30 15:35:34,456 - INFO -   Top Bullish: []
+2026-11-30 15:35:34,456 - INFO -   Top Bearish: []
+2026-11-30 15:35:34,457 - INFO - ============================================================
+2026-11-30 15:35:34,458 - INFO - STEP 5: Generating Daily Report
+2026-11-30 15:35:34,459 - INFO - ============================================================
+2026-11-30 15:35:34,464 - INFO -   Report generated successfully
+2026-11-30 15:35:34,465 - INFO - ============================================================
+2026-11-30 15:35:34,466 - INFO - ✅ ALL STEPS COMPLETED SUCCESSFULLY
+2026-11-30 15:35:34,467 - INFO - 📁 Data saved to: stock_intelligence/2026-11-30/
+2026-11-30 15:35:34,467 - INFO - ============================================================
+
+📊 Collection Summary:
+  • Option chains: 0 stocks
+  • Gainers: 0
+  • Losers: 0
+  • OI Spurts: 0
+  • Predictions: 0
+
+📁 Data saved to: stock_intelligence/2026-11-30/
+[2026-11-30 15:35:34] ==============================================
+[2026-11-30 15:35:34] ✅ COLLECTION COMPLETED
+[2026-11-30 15:35:35] ==============================================

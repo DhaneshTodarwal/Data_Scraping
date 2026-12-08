@@ -1,0 +1,51 @@
+{
+    "date": "2026-12-08",
+    "score": -0.5,
+    "bias": "\ud83d\udfe1 RANGEBOUND / NEUTRAL BIAS",
+    "recommended_strategy": "\u2696\ufe0f Short Straddle / Short Strangle. Ideal for 9:20 AM Straddle Strategy to collect premium decay.",
+    "score_details": [
+        [
+            "S&P 500 Weak Close",
+            -1.0,
+            "-1.02%"
+        ],
+        [
+            "Nasdaq Weak Close",
+            -0.5,
+            "-1.49%"
+        ],
+        [
+            "US VIX Spike",
+            -0.5,
+            "+7.34%"
+        ],
+        [
+            "Brent Crude Decline",
+            0.5,
+            "-2.18%"
+        ],
+        [
+            "USD/INR Rupee Apprec",
+            0.5,
+            "-0.51%"
+        ],
+        [
+            "FII Cash Net Buying",
+            0.5,
+            "+683.6 Cr"
+        ],
+        [
+            "DII Cash Strong Buying",
+            0.5,
+            "+3,344.6 Cr"
+        ],
+        [
+            "FII Net Index Fut Net Short",
+            -0.5,
+            "-88,818"
+        ]
+    ],
+    "pre_market_avail": true,
+    "post_market_avail": true,
+    "prev_day": "2026-12-07"
+}
