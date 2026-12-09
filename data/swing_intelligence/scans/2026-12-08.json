@@ -1,0 +1,34 @@
+[
+    {
+        "symbol": "TATAELXSI",
+        "date": "2026-12-08",
+        "close": 3927.0,
+        "pct_change": 2.3989569752281614,
+        "volume": 1152029,
+        "vol_mult": 3.1205819955619507,
+        "delivery_pct": 20.6,
+        "del_mult": 3.186312708186131,
+        "rsi": 62.54218069413539,
+        "signal": "\ud83d\ude80 MOMENTUM BREAKOUT",
+        "score": 1,
+        "entry_range": "3887.7 - 3966.3",
+        "target": 4319.7,
+        "stop_loss": 3691.4
+    },
+    {
+        "symbol": "INFY",
+        "date": "2026-12-08",
+        "close": 1228.9000244140625,
+        "pct_change": 0.5728782928338783,
+        "volume": 22320522,
+        "vol_mult": 1.5260540352977616,
+        "delivery_pct": 57.98,
+        "del_mult": 2.0019474618228412,
+        "rsi": 65.64713415817015,
+        "signal": "\ud83d\udce6 HEAVY DELIVERY",
+        "score": 2,
+        "entry_range": "1216.6 - 1241.2",
+        "target": 1351.8,
+        "stop_loss": 1153.9
+    }
+]

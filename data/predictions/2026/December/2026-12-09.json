@@ -1,0 +1,26 @@
+{
+    "date": "2026-12-09",
+    "score": -1.0,
+    "bias": "\ud83d\udfe1 RANGEBOUND / NEUTRAL BIAS",
+    "recommended_strategy": "\u2696\ufe0f Short Straddle / Short Strangle. Ideal for 9:20 AM Straddle Strategy to collect premium decay.",
+    "score_details": [
+        [
+            "FII Cash Heavy Selling",
+            -1.0,
+            "-10,230.4 Cr"
+        ],
+        [
+            "DII Cash Strong Buying",
+            0.5,
+            "+14,879.4 Cr"
+        ],
+        [
+            "FII Net Index Fut Net Short",
+            -0.5,
+            "-86,488"
+        ]
+    ],
+    "pre_market_avail": true,
+    "post_market_avail": true,
+    "prev_day": "2026-12-08"
+}
