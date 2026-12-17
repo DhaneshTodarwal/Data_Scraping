@@ -1,0 +1,21 @@
+{
+  "symbol": "MOTHERSON",
+  "scan_date": "2026-12-16",
+  "category": "HEAVY_DELIVERY",
+  "signal": "\ud83d\udce6 HEAVY DELIVERY",
+  "scan_close": 168.37,
+  "entry_range": "166.7 - 170.1",
+  "target": 185.2,
+  "stop_loss": 158.3,
+  "rsi_at_scan": 56.79,
+  "vol_mult": 2.73,
+  "delivery_pct": 58.75,
+  "del_mult": 2.51,
+  "status": "ACTIVE",
+  "daily_updates": [],
+  "result": null,
+  "exit_date": null,
+  "exit_price": null,
+  "pnl_pct": null,
+  "reason": null
+}

@@ -52,6 +52,16 @@
       "pct_vs_scan": -0.96,
       "status": "ACTIVE",
       "delivery_pct": 59.63
+    },
+    {
+      "date": "2026-12-16",
+      "open": 723.0,
+      "high": 733.0,
+      "low": 716.5499877929688,
+      "close": 720.5499877929688,
+      "pct_vs_scan": -0.35,
+      "status": "ACTIVE",
+      "delivery_pct": 58.45
     }
   ],
   "result": null,

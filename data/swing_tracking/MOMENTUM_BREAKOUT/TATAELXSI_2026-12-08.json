@@ -11,7 +11,7 @@
   "vol_mult": 3.12,
   "delivery_pct": 20.6,
   "del_mult": 3.19,
-  "status": "ACTIVE",
+  "status": "SL_HIT",
   "daily_updates": [
     {
       "date": "2026-12-11",
@@ -22,11 +22,21 @@
       "pct_vs_scan": -0.31,
       "status": "ACTIVE",
       "delivery_pct": 24.57
+    },
+    {
+      "date": "2026-12-16",
+      "open": 3770.0,
+      "high": 3784.89990234375,
+      "low": 3630.10009765625,
+      "close": 3658.60009765625,
+      "pct_vs_scan": -6.83,
+      "status": "SL_HIT",
+      "delivery_pct": 27.17
     }
   ],
-  "result": null,
-  "exit_date": null,
-  "exit_price": null,
-  "pnl_pct": null,
-  "reason": null
+  "result": "LOSS",
+  "exit_date": "2026-12-16",
+  "exit_price": 3691.4,
+  "pnl_pct": -6.93,
+  "reason": "Stop-loss \u20b93691.4 hit"
 }
